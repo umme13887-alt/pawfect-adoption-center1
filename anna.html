@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ANNA</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class ="cats-page">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cats.html">Adopt</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <h1>ANNA</h1>
+        <img src="Downloads/russianblue.jpg" alt="ANNA" class="anna-image" >
+        <h2>ABOUT ANNA</h2>
+
+        <p id="message"></p>
+        <button onclick="sendRequest()">Send Adoption Request</button>
+
+        <p><strong>Age:</strong> 2 years</p>
+        <p><strong>Personality:</strong> gets attached to her owners and enjoys being the center of attention</p>
+        <p><strong>Favorite Activities:</strong> Playing with feather toys and sunbathing</p>
+        <p><strong>Adoption Status:</strong> Available for adoption</p>
+        <p><strong>Adoption Fee:</strong> $100</p>
+        <p><strong>Breed:</strong> Ragdoll</p>
+        <a href="cats.html">
+        <button>BACK TO CATS</button>
+        </a>
+    </body>
+
+    <script>
+        function sendRequest() {
+            // Simulate sending an adoption request
+            document.getElementById("message").innerHTML = "Adoption request sent!";
+        }
+    </script>
+</html>

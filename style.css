@@ -1,0 +1,224 @@
+
+.hero{
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)),
+                url("Downloads/catbanner3.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content{
+    color: rgb(0, 0, 0);
+}
+
+.hero h1{
+    font-size: 60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:35px;
+}
+
+.hero-btn{
+
+    background:#ce5c82;
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    padding:16px 35px;
+    border-radius:50px;
+    font-size:20px;
+    transition:0.3s;
+
+}
+
+.hero-btn:hover{
+
+    background:#ce5c82;
+
+}
+
+nav{
+    text-align: center;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    margin: 0 15px;
+    
+}
+button{
+    padding: 10px 20px;
+    background-color: #ce5c82;
+    color: #2b2020;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    font-style: bold;
+    display: inline-block;
+    width:auto;
+}
+.cats-page{
+    background-color: #b15d79;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    display: grid;
+}
+.cats-page h1{
+    color: #181414;
+    text-align: center;
+    margin-top: 20px;
+}
+.cats-page h2{
+    color: #181414;
+    text-align: center;
+    margin-top: 10px;
+}
+.cats-page p{
+    color: #181414;
+    text-align: center;
+    margin-top: 5px;
+}
+.cats-page img{
+    display: block;
+    margin: 0 auto;
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.cat-card{
+    text-align: center;
+    font-style:bold;
+    width: 300px;
+}
+.parent-div{
+    display:grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap:  30px;
+    justify-content: center;
+}
+
+.milo-image{
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.luna-image{
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.liz-image{
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+.bella-image{
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+#message{
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.contact-page{
+    background: #db84a1;
+    min-height: 100vh;
+    margin: 50px auto;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    width:80%;
+    max-width: 700px;
+    padding-top: 100px;
+
+}
+/* 📱 Mobile Devices */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .hero {
+        height: 70vh;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .hero-btn {
+        padding: 12px 25px;
+        font-size: 18px;
+    }
+
+    .parent-div {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .cat-card {
+        width: 90%;
+        margin: auto;
+    }
+
+    .cat-card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .contact-page{
+        width: 90%;
+        margin: 40px auto;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
